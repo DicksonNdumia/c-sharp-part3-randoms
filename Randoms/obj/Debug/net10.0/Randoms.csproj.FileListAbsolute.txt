@@ -1,0 +1,14 @@
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\bin\Debug\net10.0\Randoms.exe
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\bin\Debug\net10.0\Randoms.deps.json
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\bin\Debug\net10.0\Randoms.runtimeconfig.json
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\bin\Debug\net10.0\Randoms.dll
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\bin\Debug\net10.0\Randoms.pdb
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\obj\Debug\net10.0\Randoms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\obj\Debug\net10.0\Randoms.AssemblyInfoInputs.cache
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\obj\Debug\net10.0\Randoms.AssemblyInfo.cs
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\obj\Debug\net10.0\Randoms.csproj.CoreCompileInputs.cache
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\obj\Debug\net10.0\Randoms.dll
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\obj\Debug\net10.0\refint\Randoms.dll
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\obj\Debug\net10.0\Randoms.pdb
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\obj\Debug\net10.0\Randoms.genruntimeconfig.cache
+C:\Users\Dickson\RiderProjects\Randoms\Randoms\obj\Debug\net10.0\ref\Randoms.dll
